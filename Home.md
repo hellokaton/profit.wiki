@@ -1,0 +1,29 @@
+## 安装说明
+
+该说明针对于服务器环境，如 Ubuntu、CentOS，您只需要有 JDK8 的环境即可。
+
+## 安装 JDK
+
+**Ubuntu**
+
+```bash
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt update
+sudo apt install oracle-java8-installer
+sudo apt install oracle-java8-set-default
+java -version
+```
+
+**CentOS**
+
+```bash
+wget --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u102-b14/jdk-8u102-linux-x64.rpm
+sudo yum localinstall jdk-8u102-linux-x64.rpm
+java -version
+```
+
+## 安装打赏系统
+
+```bash
+# TODO
+```
