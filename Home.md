@@ -17,8 +17,8 @@ java -version
 **CentOS**
 
 ```bash
-wget --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u102-b14/jdk-8u102-linux-x64.rpm
-sudo yum localinstall jdk-8u102-linux-x64.rpm
+  wget -c --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/8u131-b11/d54c1d3a095b4ff2b6607d096fa80163/jdk-8u131-linux-x64.rpm
+sudo yum localinstall jdk-8u131-linux-x64.rpm
 java -version
 ```
 
