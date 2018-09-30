@@ -14,7 +14,7 @@
 开启之后，有赞才会在支付成功之后回调信息到你的服务器
 
 - 开启地址: [https://console.youzanyun.com/application/msg_config](https://console.youzanyun.com/application/msg_config)
-- `推送网址`格式为：`http://域名/callback/youzan`
+- `推送网址`格式为：`http://域名/callback/youzan` （如果你的站点是 IP:端口 形式就输入 `http://IP:端口/callback/youzan`）
 - `推送配置`勾选：**交易消息V3-交易支付**
 
 ## 安装 JDK
