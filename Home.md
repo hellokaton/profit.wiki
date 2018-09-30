@@ -45,7 +45,9 @@ wget -qO- git.io/fxf5i | bash
 
 然后访问浏览器的 `http://IP:16777` 即可安装。
 
-后台登录地址：http://IP:16777/login
+> 如果您通过该脚本下载失败可能是服务器无法连接到 Github，参考 [install.sh](https://github.com/biezhi/profit/blob/master/install.sh) 下载最新版本进行手动安装。
+
+后台登录地址：`http://IP:16777/login`
 
 ## 脚本说明
 
