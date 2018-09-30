@@ -39,6 +39,8 @@ java -version
 
 在 [Github](https://github.com/biezhi/make-money/releases) 下载最新版本发布包。
 
+> 部分脚本尚未完成，故需要手动下载，如 
+
 ```bash
 unzip make-money.zip
 cd make-money
@@ -46,3 +48,27 @@ sh tool start
 ```
 
 然后访问浏览器的 `http://IP:16777` 即可安装。
+
+## Nginx 配置
+
+如果你想使用 Nginx 绑定域名，下面是一份参考配置。
+
+```bash
+server {
+  listen 80;
+  server_name pay.biezhi.me;
+  access_log off;
+
+  location / {
+    proxy_pass http://127.0.0.1:16777;
+    proxy_read_timeout 300;
+    proxy_connect_timeout 300;
+    proxy_redirect     off;
+
+    proxy_set_header   X-Forwarded-Proto $scheme;
+    proxy_set_header   Host              $http_host;
+    proxy_set_header   X-Real-IP         $remote_addr;
+  }
+  
+}
+```
