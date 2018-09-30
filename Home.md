@@ -45,6 +45,8 @@ wget -qO- git.io/fxf5i | bash
 
 然后访问浏览器的 `http://IP:16777` 即可安装。
 
+后台登录地址：http://IP:16777/login
+
 ## Nginx 配置
 
 如果你想使用 Nginx 绑定域名，下面是一份参考配置。
