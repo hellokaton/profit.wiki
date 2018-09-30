@@ -2,6 +2,8 @@
 
 该说明针对于服务器环境，如 Ubuntu、CentOS，您只需要有 JDK8 的环境即可。
 
+> 老铁，先 star 后安装，保平安！
+
 ## 申请有赞云开发者
 
 1. 提前注册好 [有赞](https://www.youzan.com/)，注册好有赞之后，再注册 [有赞云](https://console.youzanyun.com/register) 个人开发者
