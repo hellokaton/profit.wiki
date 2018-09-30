@@ -24,6 +24,12 @@ java -version
 
 ## 安装打赏系统
 
+在 [Github](wget https://github.com/biezhi/make-money/releases) 下载最新版本发布包。
+
 ```bash
-# TODO
+unzip make-money.zip
+cd make-money
+sh tool start
 ```
+
+然后访问浏览器的 `http://IP:16777` 即可安装。
