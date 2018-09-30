@@ -37,7 +37,7 @@ java -version
 
 ## 安装打赏系统
 
-在 [Github](wget https://github.com/biezhi/make-money/releases) 下载最新版本发布包。
+在 [Github](https://github.com/biezhi/make-money/releases) 下载最新版本发布包。
 
 ```bash
 unzip make-money.zip
