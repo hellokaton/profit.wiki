@@ -38,7 +38,10 @@ java -version
 ## 安装打赏系统
 
 ```bash
-wget -qO- git.io/fxfSk | bash
+wget https://github.com/biezhi/make-money/releases/download/v1.0.0/make-money.tar.gz
+tar -zxvf make-money.tar.gz
+cd make-money
+sh tool start
 ```
 
 然后访问浏览器的 `http://IP:16777` 即可安装。
