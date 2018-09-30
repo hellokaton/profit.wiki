@@ -47,6 +47,22 @@ wget -qO- git.io/fxf5i | bash
 
 后台登录地址：http://IP:16777/login
 
+## 脚本说明
+
+在 `profit` 根目录下有一个名为 `tool` 的文件，该文件为帮助脚本。
+
+```bash
+» sh tool
+Usage: tool {start | stop | restart | status | upgrade | log}
+```
+
+- start: 启动 profit
+- stop: 停止 profit
+- restart: 重启 profit
+- status: 查看 profit 运行状态
+- log: 查看 profit 运行日志
+- upgrade: 升级 profit，会自动备份
+
 ## Nginx 配置
 
 如果你想使用 Nginx 绑定域名，下面是一份参考配置。
