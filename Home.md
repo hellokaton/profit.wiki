@@ -41,6 +41,8 @@ java -version
 
 ```bash
 wget -qO- git.io/fxf5i | bash
+cd profit
+sh tool start
 ```
 
 然后访问浏览器的 `http://IP:16777` 即可安装。
