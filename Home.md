@@ -75,13 +75,9 @@ Usage: tool {start | stop | restart | status | upgrade | log}
 server {
   listen 80;
   server_name pay.biezhi.me;
-  access_log off;
 
   location / {
     proxy_pass http://127.0.0.1:16777;
-    proxy_read_timeout 300;
-    proxy_connect_timeout 300;
-    proxy_redirect     off;
 
     proxy_set_header   X-Forwarded-Proto $scheme;
     proxy_set_header   Host              $http_host;
